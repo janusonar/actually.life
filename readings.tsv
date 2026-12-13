@@ -4,7 +4,7 @@
 # Sign: effect/lower/upper are signed along predicted_direction (positive = as predicted); claim_threshold > 0.
 # predicted_direction in {+,-}; reading in {detected,contradicted,below_resolution,unresolved}.
 # reading is assigned by one deterministic precedence, first match wins:
-#   1 unresolved       instrument_valid=0 (for this instrument_id; a stored value != the recomputed conjunction counts as 0), OR N < N_min, OR any numeric field of the row or its Layer-1 record empty or non-finite (NA, +-inf, NaN) — field named
+#   1 unresolved       instrument_valid=0 (for this instrument_id; a Layer-1 record outside its domain in instrument.tsv counts as 0), OR N < N_min, OR any numeric field of the row or its Layer-1 record empty or non-finite (NA, +-inf, NaN), OR lower > upper, OR claim_threshold <= 0, OR predicted_direction not in {+,-} — reason named
 #   2 below_resolution  signal_magnitude <= input_floor_lo, OR claim_threshold < output_resolution   (decided before data)
 #   3 detected         lower >= claim_threshold, instrument valid + sensitive
 #   4 contradicted     upper < claim_threshold, sensitive instrument, valid control
