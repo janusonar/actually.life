@@ -8,7 +8,7 @@
 # Boolean checks (1 holds / 0 fails):
 #   parser_ok, raw_integrity (raw matches the artifact_set digest),
 #   control_streams (the named list fixed in INSTRUMENT.md: seqB,seqC,seeds,bin-md5,corpus-md5,cm=),
-#   sensitivity_positive (the forced-signal row at the declared magnitude returns `detected` under the reading law),
+#   sensitivity_positive (the forced-signal row meets the `detected` numeric rule from Layer-1 fields alone; defined below, never through the reading law),
 #   resolution_measured (the numbers above are measured, not asserted),
 #   provenance_ok (every manifest in artifact_set carries force_site, a source hash, a HEAD whose tree contains it, and a build record incl bin hash).
 # base_valid = parser_ok && raw_integrity && control_streams && resolution_measured && provenance_ok (the five excluding sensitivity).
