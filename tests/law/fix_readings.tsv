@@ -1,0 +1,15 @@
+# fixture Layer-2 rows; header identical to readings.tsv:12 (16 columns); `reading` = expected verdict
+instrument_id	axis	regime	claim	estimand	predicted_direction	signal_magnitude	effect	lower	upper	interval_method	interval_level	N	N_min	claim_threshold	reading
+I1	happy_detected_rule3	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	40	30	0.2	detected
+I1	branch1_row_effect_empty	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5		0.25	0.35	paired-t	0.95	40	30	0.2	unresolved
+I4	branch1_L1_floor_lo_NaN	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	40	30	0.2	unresolved
+I5	branch1_L1_float_tol_empty	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	40	30	0.2	unresolved
+I3	branch2_stored_ne_recomputed	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	40	30	0.2	unresolved
+I2	rule1_honest_iv_zero	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	40	30	0.2	unresolved
+I1	rule2_beats_rule3_input_floor	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	0.5	0.3	0.25	0.35	paired-t	0.95	40	30	0.2	below_resolution
+I1	rule2_beats_rule3_ct_below_res	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	40	30	0.005	below_resolution
+I1	rule1_N_lt_Nmin_beats_rule3	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	10	30	0.2	unresolved
+I1	rule5_straddle	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.2	0.1	0.4	paired-t	0.95	40	30	0.2	unresolved
+I1	rule4_contradicted	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.1	0.05	0.15	paired-t	0.95	40	30	0.2	contradicted
+I7	double_route_forced_N_empty	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.25	0.35	paired-t	0.95	40	30	0.2	unresolved
+I1	OUTSIDE_GATE_lower_gt_upper	seeds=1-8;arm=live;window=0,1;site=1	c	e	+	5	0.3	0.3	0.1	paired-t	0.95	40	30	0.2	detected

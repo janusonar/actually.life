@@ -1,0 +1,13 @@
+# v2.3 fixture Layer-1 records: I1-I7 from v2.2 set + I8-I12 for the domain clauses; header = instrument.tsv:18
+instrument_id	axis	regime	readout	artifact_set	ladder_artifact	input_floor_lo	input_floor_hi	output_resolution	float_tol	parser_ok	raw_integrity	control_streams	resolution_measured	provenance_ok	base_valid	forced_lower	forced_claim_threshold	forced_N	forced_N_min	sensitivity_positive	instrument_valid
+I1	happy	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	1	1	1	1	1	1	0.5	0.3	40	30	1	1
+I2	honest_zero_provenance	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	1	1	1	1	0	0	0.5	0.3	40	30	0	0
+I3	stored_lie_all_three	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	1	1	1	1	0	1	0.5	0.3	40	30	1	1
+I4	l1_nonfinite_nan	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	NaN	2.0	0.01	0.001	1	1	1	1	1	1	0.5	0.3	40	30	1	1
+I5	l1_empty_float_tol	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01		1	1	1	1	1	1	0.5	0.3	40	30	1	1
+I7	forced_N_empty_double_route	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	1	1	1	1	1	1	0.5	0.3		30	0	0
+I8	lie_only_base_valid	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	1	1	1	1	1	0	0.5	0.3	40	30	1	1
+I9	lie_only_sensitivity	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	1	1	1	1	1	1	0.5	0.3	40	30	0	1
+I10	floor_order_lo_gt_hi	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	2.0	1.0	0.01	0.001	1	1	1	1	1	1	0.5	0.3	40	30	1	1
+I11	forced_ct_zero_certifies	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	1	1	1	1	1	1	0.5	0	40	30	1	1
+I12	check_bit_two	seeds=1-8;arm=live;window=0,1;site=1	act	a:x	l:y	1.0	2.0	0.01	0.001	2	1	1	1	1	0	0.5	0.3	40	30	0	0
